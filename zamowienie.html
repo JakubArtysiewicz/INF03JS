@@ -25,10 +25,10 @@
         <section class="sekcjaLewa" >
             <h3> Zamówienie </h3>
             <label for="inputObraz">Wybierz obraz:</label>
-            <input type="file" accept=".jpg" class="inputObraz" />
+            <input id="inputObraz" type="file" accept="image/jpeg" class="inputObraz" />
             <label for="inputNumer" >Liczba kopii:</label>
-            <input type="number" class="inputNumer" /> 
-            <input value="blsz" name="papier" type="radio" checked> Papier błyszczący </input> 
+            <input id="inputNumer" type="number" class="inputNumer" />
+            <input value="blsz" name="papier" type="radio" checked> Papier błyszczący </input>
             <input value="mat" name="papier" type="radio"> Papier matowy </input>
             <button onclick="onClickFunction()">Dodaj do koszyka</button>
         </section>
@@ -45,7 +45,7 @@
                 </li>
             </ul>
         </nav>
-        <section class="sekcjaPrawa">
+        <section id="sekcjaPrawa" class="sekcjaPrawa">
             <h3> Koszyk </h3>
             <div class="wynik"></div>
         </section>
